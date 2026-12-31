@@ -1,0 +1,28 @@
+# Secrets — never commit these
+.env
+*.env
+tokens.json
+
+# Personal data — keep your real health data out of the public repo
+raw/*
+clean/*
+!raw/.gitkeep
+!clean/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Local backups
+backup_*/
+
+# Jupyter / Anaconda cruft
+.ipynb_checkpoints/
+anaconda_projects/

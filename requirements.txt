@@ -1,0 +1,7 @@
+requests
+python-dotenv
+pandas>=2.0
+numpy
+matplotlib
+statsmodels
+jupyterlab
